@@ -135,7 +135,7 @@ const loginUser =
       await user.save();
 
       const resetUrl =
-        `https://smart-ai-backend-2bue.onrender.com/reset-password/${resetToken}`;
+        `https://smart-ai-backend-f9fd.onrender.com/reset-password/${resetToken}`;
 
       const transporter =
         nodemailer.createTransport(
